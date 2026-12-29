@@ -125,3 +125,44 @@ Renichi’s Dialogue about Larva Tiamat: “Mother of humanity?” “Well, that
 Renichi’s Dialogue about Ashiya Douman: “You attempted to become a Beast?” “Why?” “No, I genuinely don't understand the appeal.”
 
 Renichi’s Dialogue about Yato: “So that's what became of me in that history.” “No. That's not quite right.” “You're not me.” “You're Yato.” “I suppose the least I can do is remember that.”
+
+GAME COMBAT MECHANICS
+Class: Beast (Unassigned — Deals 1.5x effective damage against Standard Seven Classes & Ruler/Avenger/Moon Cancer; takes 1.0x neutral damage from most classes, with unique Anti-Human Order defensive interactions).
+
+Stats (Lv. 90): HP: 15,240 | ATK: 12,480
+
+Command Card Deck: Q A A B B (Arts-Crit / Single-Target Boss Killer with Ascension-Shifting NP)
+
+Quick (4 hits): Releases invisible multi-directional slashes (Lurking Blade unmanifested) while stepping smoothly past the target.
+
+Arts (4 hits): Uses Pre-Emptive Initiative to sidestep an incoming strike and deliver a rapid battōjutsu draw slash with Scherzo Cerberus crackling with pale lightning.
+
+Buster (3 hits): Manifests the crimson-black Lurking Blade of Decapitation on his right arm for a heavy, ground-splitting cleaving arc.
+
+Extra (6 hits): Flashes forward with Ewigkeit Setsuna (turquoise eyes glowing), delivering an Abstraction Cut that paralyzes the target before finishing with a synchronized strike.
+
+Class Skills (Passives)
+
+Authority of the Beast (A+): Increases own Critical Damage by 10% and increases own Debuff Success Rate by 10%.
+
+Independent Manifestation (A++): Increases own Critical Star Drop Rate by 10%, Critical Damage by 10%, and grants 100% Instant-Death & Mental Debuff Resistance.
+
+Nega-Progression (EX): Grants self Buff Removal Resistance (30%) and reduces incoming enemy Critical Attack Chance by 20% (denying enemies the "progression" of momentum). 
+
+Divinity (EX): Increases own damage by 250.
+
+Eternal Visitor (A → C): (Degrades to Rank C after clearing his Interlude) Grants self Immunity to Terrain-based Debuffs and increases own NP Generation Rate by 10%.
+
+Active Skills
+
+Skill 1: Ewigkeit Setsuna (EX) (Cooldown: 8 → 6 turns) Lore: Accelerates Renichi's personal time while reading the enemy's unconscious neurological commitment via Pre-Emptive Initiative. Effects: Applies Evade (2 times, 3 turns) to self. Increases own Critical Star Gather Rate (300%–500%, 3 turns) and Critical Damage (30%–50%, 3 turns). Gains 15–25 Critical Stars immediately. Reduces own Skill Cooldowns by 1 turn (representing expanded subjective time within a single turn).
+
+Skill 2: Self-Remorseless (EX) (Cooldown: 8 → 6 turns) Lore: Manifests the Lurking Blade of Decapitation, stripping away biological limits and converting exchanged killing intent into raw offensive output. Effects: Increases own Attack (20%–30%, 3 turns) and Arts & Buster Card Effectiveness (20%–30%, 3 turns). Applies Killing Intent Conversion (3 turns) to self: Increases own Attack by 10% (3 turns, stackable) each time Renichi is targeted by an enemy attack or debuff. Demerit: Applies Cannot Receive Ally Targetable Buffs (1 turn) (reflecting the cruel restriction that ordinary contact without killing intent is forbidden while active).
+
+Skill 3: Timelight Armor (EX — Limited) (Cooldown: 9 → 7 turns) Lore: Deploys the defensive aspect of Atzmus — Also Sprach Zarathustra, degraded to Anti-Purge Defense level to fit his Servant Saint Graph without shattering it. Effects: Applies Solemn Defense / Anti-Purge Defense (2 times, 3 turns) to self. Charges own NP Gauge (30%–50%). Inflicts Stagnation [Skill & NP Seal + Defense Down 20%] (1 turn) on all enemies (Guaranteed unless enemy possesses EX-rank Authority/Root connection).
+
+Noble Phantasm (Ascension-Dependent)
+
+Ascension 1 & 2 NP: Lurking Blade of Decapitation: Tragic Alternative — Rank: A++ | Card Type: Arts | Target: Single Target (8 Hits) Lore: Actualizes the Guillotine Curse upon striking the target's physiological neck, denying their Concept of Life. NP Effects: Applies Ignore Invincible (1 turn) and Damage Plus vs. [Alive / Humanoid] enemies (150%–200%, Overcharge) to self before attacking. Deals massive Single-Target Arts Damage (900%–1500%). Inflicts Instant-Death (100%–200% chance) on targets possessing a Concept of Death, and inflicts Curse (3,000 damage/turn, 5 turns) + Buff Block (1 time, 3 turns). Animation: Renichi’s turquoise eyes flare bright as time slows to a crawl (Ewigkeit Setsuna). His right arm morphs into crimson-black organic armor, sprouting the massive curved blade. He steps effortlessly past the enemy's frozen attack, delivers a single, surgical horizontal slash across their neck, and calmly steps away as a red guillotine seal snaps shut behind them.
+
+Ascension 3 NP: Eight Lotus of Standstills: Spiral Decapitation (Unlocked when set to Ascension 3: The Nefarious Thing — shifts his NP from an execution blade to an ontological boss-killer) Rank: EX | Card Type: Arts | Target: Single Target (8 Hits) Lore: Unfolds the eight crimson-black lotus blades, imposing Stagnation on the target's ontology to expose a visible crimson spiral before executing them regardless of immortality or lack of a Death concept. NP Effects: Removes all Guts, Invincibility, Solemn Defense, and Damage Cut buffs from the target before dealing damage (Unkillability Conversion). Deals Super Effective Damage (150%–200%, Overcharge) against [Immortal / Undead / Beast / Threat to Humanity] enemies. Deals massive Single-Target Arts Damage (900%–1500%). Inflicts Stagnation (Stun, 1 turn) and Permanent Max HP Reduction (5,000) on the target. Animation: Renichi transforms into The Nefarious Thing—ashen-grey skin, blazing crimson hair, obsidian armor, and eight colossal crimson-and-black lotus blades erupting behind him. One blade strikes first, freezing the target in place and painting a glowing crimson spiral across their chest. Renichi’s eyes flash as all eight blades detach into sweeping crescent arcs, converging simultaneously onto the spiral in a blinding burst of compressed supernova light while the colossal golden clockwork of his Kaminagara chimes behind him.
